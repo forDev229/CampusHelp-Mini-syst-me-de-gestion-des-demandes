@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>campus-help</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <div>
+            <h1>CampusHelp</h1>
+        </div>
+        <div>
+            <h4>Mini système de gestion des demandes</h4>
+        </div>
+    </header>
+    <main>
+        <section class="formulaire-demande">
+            <div class="form-titre">
+                <h1>Créez votre demande</h1>
+            </div>
+            <form id="request-form">
+                <div class="form-group">
+                    <label for="nom">Nom et Prénom </label>
+                    <input type="text" id="nom" placeholder="Entrez votre nom" required>
+                </div>
+                <div class="form-group">
+                    <label for="titre">Titre de la demande </label>
+                    <input type="text" id="titre" placeholder="Entrez un titre ..." required>
+                </div>
+                <div class="form-group">
+                    <label for="categorie">Catégorie de la demande</label>
+                    <select name="categorie" id="categorie" required>
+                        <option value="Autre">Autres</option>
+                        <option value="Achat">Achat de ticket</option>
+                        <option value="Vente">Vente de ticket</option>
+                        <option value="Modification">Modification de ticket</option>
+                        <option value="Remboursement">Demande de remboursement</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="description">Description de la demande </label>
+                    <textarea name="description" id="description" placeholder="Entrez votre description"
+                        required></textarea>
+                </div>
+                <div class="form-group">
+                    <button type="submit">Envoyer votre demande</button>
+                </div>
+            </form>
+        </section>
+        <section class="tableau-demande">
+            <div>
+                <h2>Tableau de demandes</h2>
+            </div>
+            <div>
+                <select  id="category-filter">
+                        <option value="Toutes">Toutes</option>
+                        <option value="Autre">Autres</option>
+                        <option value="Achat">Achat de ticket</option>
+                        <option value="Vente">Vente de ticket</option>
+                        <option value="Modification">Modification de ticket</option>
+                        <option value="Remboursement">Demande de remboursement</option>
+                </select>
+            </div>
+            <div id="requests-list"></div>
+            <div id="request-details"></div>
+        </section>
+    </main>
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>
